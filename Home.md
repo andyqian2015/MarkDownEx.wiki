@@ -16,7 +16,7 @@ Welcome to the MarkDownEx wiki!
 > the present is out past
 
 ## Image
-![Image of YAktocat](http://octodex.github.com/images/yaktocat.png)
+![YAktocat Image](http://octodex.github.com/images/yaktocat.png)
 
 ## inline code
 `void main()`  
