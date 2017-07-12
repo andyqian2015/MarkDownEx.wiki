@@ -22,7 +22,7 @@ Welcome to the MarkDownEx wiki!
 [Github!](http://github.com)
 
 ## Split line
-***
+*** this is a split line !
 
 
 
