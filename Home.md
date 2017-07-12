@@ -83,6 +83,9 @@ this is Cut-off line test
 ## Strikethrough
 ~~this~~ 
 
+## Automic Link
+http://www.github.com/
+
  
 
 
