@@ -16,7 +16,7 @@ Welcome to the MarkDownEx wiki!
 > the present is out past
 
 ## Image
-![Github Logo](/images/logo.png)
+![GitHub Logo](/images/logo.png)
 Format: ![Alt Text](url)
 
 ## inline code
