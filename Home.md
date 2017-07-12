@@ -20,9 +20,9 @@ Welcome to the MarkDownEx wiki!
 
 ## inline code
 `void main()`  
-`{  
-&#160;&#160;&#160;&#160;int a = 4 ;`  
-&#160;&#160;&#160;&#160;`}`
+`{`  
+&#160;&#160;&#160;&#160;`int a = 4 ;`  
+`}`
 
 ## Link
 [Gitub!](http://github.com)
