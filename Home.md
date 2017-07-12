@@ -16,8 +16,7 @@ Welcome to the MarkDownEx wiki!
 > the present is out past
 
 ## inline code
-'<int a = 4>'  
-'<int b = 6>'
+'int a = 4'  
 
 
 
