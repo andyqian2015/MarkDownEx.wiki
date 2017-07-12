@@ -11,9 +11,13 @@ Welcome to the MarkDownEx wiki!
 |Name            |Andy          |qian         |
 |Num             |102           |456          |
 
-# Blockquates
+## Blockquates
 > We are living the future so  
 > the present is out past
+
+## inline code
+'int a = 4'  
+'int b = 6'
 
 
 
