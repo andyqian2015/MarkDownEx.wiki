@@ -86,6 +86,9 @@ this is Cut-off line test
 ## Automic Link
 http://www.github.com/
 
+## image Test
+![image](http://github.com/andyqian2015/MarkDownEx/raw/master/dog.jpg)
+
  
 
 
