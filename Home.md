@@ -17,7 +17,7 @@ Welcome to the MarkDownEx wiki!
 
 ## inline code
 `void main()`  
- <a>`{`</a>
+ <a>   `{`</a>
 
 
 
