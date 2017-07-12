@@ -19,7 +19,7 @@ Welcome to the MarkDownEx wiki!
 `void main()`  
 
 ## Link
-[Github!]<http://github.com>
+[Github!](http://github.com)
 
 
 
