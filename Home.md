@@ -16,7 +16,8 @@ Welcome to the MarkDownEx wiki!
 > the present is out past
 
 ## inline code
-`int a = 4` 
+`<int a = 4>` 
+`void main()`
 
 
 
