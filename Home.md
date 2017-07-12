@@ -16,8 +16,7 @@ Welcome to the MarkDownEx wiki!
 > the present is out past
 
 ## Image
-![GitHub Logo](/images/logo.png)
-Format: ![Alt Text](url)
+![Image of YAktocat](http://octodex.github.com/images/yaktocat.png)
 
 ## inline code
 `void main()`  
@@ -29,7 +28,6 @@ Format: ![Alt Text](url)
 this is a split line!
 ***  
 this is a split line test!
-
 
 ## Unordered
 * Item1
