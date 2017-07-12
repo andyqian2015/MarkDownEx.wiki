@@ -9,6 +9,7 @@ Welcome to the MarkDownEx wiki!
 |Table           |Line1         |
 |----------------|--------------|
 |Name            |Andy          |
+|Num             |102           |
 
 
 
