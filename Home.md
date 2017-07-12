@@ -16,7 +16,7 @@ Welcome to the MarkDownEx wiki!
 > the present is out past
 
 ## Image
-![Mou icon](http://mouapp.com/MOu_128.png)
+![Github Logo](/images/logo.png)
 
 ## inline code
 `void main()`  
