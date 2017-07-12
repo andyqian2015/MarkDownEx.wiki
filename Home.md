@@ -17,7 +17,7 @@ Welcome to the MarkDownEx wiki!
 
 ## inline code
 `void main()`  
-半方大的空白&ensp;或&#8194；`{`
+半方大的空白&ensp;或&#8194`{`
 
 
 
