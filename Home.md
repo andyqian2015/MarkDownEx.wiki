@@ -78,7 +78,10 @@ this is Cut-off line test
 - [ ] banana
 
 ## emoji  
-:+1: :100: 
+:+1: :100:
+
+## Strikethrough
+~~this~~ 
 
  
 
