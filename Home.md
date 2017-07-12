@@ -32,6 +32,15 @@ if(isAwesome)
 }
 ```
 
+## inline code2
+```javascript
+if(isAwesome) 
+{
+   return ture
+}
+```
+
+
 ## Link
 [Gitub!](http://github.com)
 
