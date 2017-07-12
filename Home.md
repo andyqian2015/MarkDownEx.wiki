@@ -17,6 +17,7 @@ Welcome to the MarkDownEx wiki!
 
 ## Image
 ![Github Logo](/images/logo.png)
+Format: ![Alt Text](url)
 
 ## inline code
 `void main()`  
