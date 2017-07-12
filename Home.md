@@ -15,6 +15,9 @@ Welcome to the MarkDownEx wiki!
 > We are living the future so  
 > the present is out past
 
+## Image
+[Mou icon](http://mouapp.com/MOu_128.png)
+
 ## inline code
 `void main()`  
 
