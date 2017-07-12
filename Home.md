@@ -7,7 +7,7 @@ Welcome to the MarkDownEx wiki!
 ### Title level three
 
 |Table           |Line1         |
-|________________|______________|
+|----------------|--------------|
 |Name            |Andy          |
 
 
