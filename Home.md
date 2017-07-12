@@ -19,7 +19,8 @@ Welcome to the MarkDownEx wiki!
 ![YAktocat Image](https://octodex.github.com/images/yaktocat.png)
 
 ## inline code
-`void main()`  
+`void main()` 
+&#160;&#160;&#160;&#160;`{` 
 
 ## Link
 [Gitub!](http://github.com)
