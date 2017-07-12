@@ -24,6 +24,14 @@ Welcome to the MarkDownEx wiki!
 &#160;&#160;&#160;&#160;`int a = 4 ;`  
 `}`
 
+## inline code 1
+```   
+if(isAwesome) 
+{
+   return ture
+}
+```
+
 ## Link
 [Gitub!](http://github.com)
 
