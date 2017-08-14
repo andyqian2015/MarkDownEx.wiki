@@ -16,7 +16,7 @@
 
 7：Array<T>(Array<T>&& array) 							//复制array数组内容，将array数组内存释放掉
 
-8：Array<T>& operator=(Array<T>&& array) 					//类似于5，复制array数组中的内容
+8：Array<T>& operator=(Array<T>&& array) 					        //类似于5，复制array数组中的内容
 
 9：Array<T> clone() const 							//复制数组数据，即使复制的数据更改了，原始数据内容不会更改
 
@@ -32,7 +32,7 @@
 
 15:void setTo(const T value)   							//将制定寄存器分配值value
 
-16:int Array<T>::getSize(const int index) const 				//获取一个msize[index]大小的vector  //msize是什么 ？
+16:int Array<T>::getSize(const int index) const 				//获取一个msize[index]大小的vector  
 
 17:inline size_t getVolume() const 						//获取分配元素的总数
 
