@@ -1,4 +1,4 @@
-# **producer模块函数功能释义**
+# **producer模块函数释义**
 ***
 ## 1:defineTemplates
 ```
