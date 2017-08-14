@@ -44,11 +44,11 @@
 
 21：const std::string Array<T>::toString() const 				//用字符串形式返回整个数组数据
 
-22：int getIndex(const std::vector<int>& indexes) const				 //将多维指数转化成等价的一维指数 ？
+22：int getIndex(const std::vector<int>& indexes) const			 //将多维指数转化成等价的一维指数
 
 23：int Array<T>::getIndexAndCheck(const std::vector<int>& indexes) const	 //类似于函数22，但是indexes的size必须和mSize大小一致
 
-24：void Array<T>::setCvMatFromSharedPtr() 					//设置一个矩阵，使得他指向boost::shared_ptr指针指向的数据
+24：void Array<T>::setCvMatFromSharedPtr() 				//设置一个矩阵，使得他指向boost::shared_ptr指针指向的数据
 
 25： T& commonAt(const int index) const 					//返回一个数据在index位置的不可修改的指针
 ```
