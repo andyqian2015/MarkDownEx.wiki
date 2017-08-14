@@ -56,11 +56,11 @@
 ```
 1:std::pair<Array<float>, std::vector<float>> CvMatToOpInput::format(const cv::Mat& cvInputData) const     //获取每一个输入图像矩阵数据的和输入分辨率,并将矩阵按比例变换后输出
 ```
-##cvMatToOpOutput
+## 3：cvMatToOpOutput
 ```
 std::tuple<double, Array<float>> CvMatToOpOutput::format(const cv::Mat& cvInputData) const  //获取每一个输入图像矩阵数据和输出分辨率的比例,并将矩阵按比例变换后输出
 ```
-## 3：datum
+## 4：datum
 ```
 1：Datum& Datum::operator=(const Datum& datum) 	//复制一个datum数据
 
@@ -70,7 +70,7 @@ std::tuple<double, Array<float>> CvMatToOpOutput::format(const cv::Mat& cvInputD
 
 4:Datum Datum::clone() 				//将当前的Datum数据clone一份
 ```
-## 4：defineTemplates
+## 5：defineTemplates
 ```
 //定义WCvMatToOpInput,WCvMatToOpOutput,WKeypointScaler,WOpOutputToCvMat的模板类  
 DEFINE_TEMPLATE_DATUM(WCvMatToOpInput);
@@ -78,13 +78,13 @@ DEFINE_TEMPLATE_DATUM(WCvMatToOpOutput);
 DEFINE_TEMPLATE_DATUM(WKeypointScaler);
 DEFINE_TEMPLATE_DATUM(WOpOutputToCvMat);
 ```
-## 5：keypointScaler
+## 6：keypointScaler
 ```
 void scale(Array<float>& arrayToScale, const float scaleInputToOutput, const float scaleNetToOutput, const Point<int>& producerSize) const                                    //将arrayToScale按mScaleMode放缩到某个区间
 
 void KeypointScaler::scale(std::vector<Array<float>>& arrayToScalesToScale, const float scaleInputToOutput, const float scaleNetToOutput, const Point<int>& producerSize) const // 函数功能同1
 ```
-## 6：maximumBase
+## 7：maximumBase
 ```
 void maximumCpu(T* targetPtr, int* kernelPtr, const T* const sourcePtr, const std::array<int, 4>& targetSize, const std::array<int, 4>& sourceSize) //当这几个参数未使用时，不报错
 
@@ -92,13 +92,13 @@ void maximumCpu(T* targetPtr, int* kernelPtr, const T* const sourcePtr, const st
 template void maximumCpu(float* targetPtr, int* kernelPtr, const float* const sourcePtr, const std::array<int, 4>& targetSize, const std::array<int, 4>& sourceSize);
 template void maximumCpu(double* targetPtr, int* kernelPtr, const double* const sourcePtr, const std::array<int, 4>& targetSize, const std::array<int, 4>& sourceSize);
 ```
-## 7：maximumBasecu
+## 8：maximumBasecu
 ```
 __global__ void fillTargetPtrPart(T* targetPtrOffsetted, const T* sourcePtrOffsetted, const int sourceIndex, const int x, const int y) 	//利用x,y和sourcePtrOffsetted对targetptrOffsetted赋值
 
 void maximumGpu(T* targetPtr, const T* const sourcePtr, const std::array<int, 4>& targetSize, const std::array<int, 4>& sourceSize) 	//获取targetPtr在某个偏移地址上的值
 ```
-## 8：maximumCaffe
+## 9：maximumCaffe
 ```
 该类主要继承于Caffe::layer的实现，从而使得caffe的使用者能够方便使用
 1：void MaximumCaffe<T>::LayerSetUp(const std::vector<caffe::Blob<T>*>& bottom, const std::vector<caffe::Blob<T>*>& top) 					//判断如果botton和top的size不为1,则抛出异常
@@ -113,7 +113,7 @@ void maximumGpu(T* targetPtr, const T* const sourcePtr, const std::array<int, 4>
 
 6：void MaximumCaffe<T>::Backward_gpu(const std::vector<caffe::Blob<T>*>& top, const std::vector<bool>& propagate_down, const std::vector<caffe::Blob<T>*>& bottom)//功能同5
 ```
-## 9：netCaffe
+## 10：netCaffe
 ```
 1：void NetCaffe::initializationOnThread()				 //初始化upCaffeNet(test net)  net:设置为GPU模式，网络为测试网络，模型与训练时模型一致
 
@@ -125,11 +125,11 @@ void maximumGpu(T* targetPtr, const T* const sourcePtr, const std::array<int, 4>
 
 5：boost::shared_ptr<caffe::Blob<float>> NetCaffe::getOutputBlob() const //返回spOutputBlob
 ```
-## 10：nmsBase
+## 11：nmsBase
 ```
 1：void nmsCpu(T* targetPtr, int* kernelPtr, const T* const sourcePtr, const T threshold, const std::array<int, 4>& targetSize, const std::array<int, 4>& sourceSize) //该函数未实现
 ```
-## 11：nmsBasecu
+## 12：nmsBasecu
 ```
 1：_global__ void nmsRegisterKernel(int* kernelPtr, const T* const sourcePtr, const int w, const int h, const T threshold) //得到某个index处的kernelPtr的值，满足在阈值范围内或在图像范围内为1，不在阈值范围内为0
 
@@ -137,7 +137,7 @@ void maximumGpu(T* targetPtr, const T* const sourcePtr, const std::array<int, 4>
 
 3： void nmsGpu(T* targetPtr, int* kernelPtr, const T* const sourcePtr, const T threshold, const std::array<int, 4>& targetSize, const std::array<int, 4>& sourceSize)//通过调用writeResultKernel给targetPtr的元素赋值 
 ```
-## 12：nmsCaffe
+## 13：nmsCaffe
 ```
 该类的功能与maximumCaffe类似
 1：void NmsCaffe<T>::LayerSetUp(const std::vector<caffe::Blob<T>*>& bottom, const std::vector<caffe::Blob<T>*>& top) 		      //如果botton和top的size不为1,系统报错
@@ -154,13 +154,13 @@ void maximumGpu(T* targetPtr, const T* const sourcePtr, const std::array<int, 4>
 
 7：void NmsCaffe<T>::Backward_gpu(const std::vector<caffe::Blob<T>*>& top, const std::vector<bool>& propagate_down, const std::vector<caffe::Blob<T>*>& bottom) //功能与6类似
 ```
-## 13：opOutputToCvMat
+## 14：opOutputToCvMat
 ```
 1:explicit OpOutputToCvMat(const Point<int>& outputResolution)  //构造函数，对mOutputResolution赋初值
 
 2：cv::Mat formatToCvMat(const Array<float>& outputData) const //将outputData数组转化成cvMat的形式返回
 ```
-## 14：point
+## 15：point
 ```
 1：Point<T>::Point(const T x_, const T y_) 		//构造一个(x_,y_)的点
 
@@ -180,7 +180,7 @@ void maximumGpu(T* targetPtr, const T* const sourcePtr, const std::array<int, 4>
 
 9：Point<T>& Point<T>::operator+=(const Point<T>& point) //两个点相加
 ```
-# 15：rectangle
+# 16：rectangle
 ```
 1:Rectangle<T>::Rectangle(const T x_, const T y_, const T width_, const T height_) 	//构造函数，对矩形区域赋初值
 
@@ -208,7 +208,7 @@ void maximumGpu(T* targetPtr, const T* const sourcePtr, const std::array<int, 4>
 
 13：Rectangle<T> operator/(const T value) const						 //功能与11类似，只是运算变为除法
 ```
-## 16：renderer
+## 17：renderer
 ```
 1:Renderer::Renderer(const unsigned long long volume, const float alphaKeypoint, const float alphaHeatMap,
                        const unsigned int elementToRender, const unsigned int numberElementsToRender) //成员变量赋初值
@@ -238,12 +238,12 @@ void maximumGpu(T* targetPtr, const T* const sourcePtr, const std::array<int, 4>
 
 12：void Renderer::gpuToCpuMemoryIfLastRenderer(float* cpuMemory) 				//将spGpuMemoryPtr数据向CPU拷贝
 ```
-## 17：resizeAndMergeBase
+## 18：resizeAndMergeBase
 ```
 1：void resizeAndMergeCpu(T* targetPtr, const T* const sourcePtr, const std::array<int, 4>& targetSize,
                            const std::array<int, 4>& sourceSize, const std::vector<T>& scaleRatios) //当函数里的参数未定义时，不提示错误,该函数未实现
 ```
-## 18：resizeAndMergeBasecu
+## 19：resizeAndMergeBasecu
 ```
 1:  __global__ void resizeKernel(T* targetPtr, const T* const sourcePtr, const int sourceWidth, const int sourceHeight, const int targetWidth,
                                  const int targetHeight) 										//获取targetPtr在TargetWidth和targetHeight上某个像素点的值
@@ -254,7 +254,7 @@ void maximumGpu(T* targetPtr, const T* const sourcePtr, const std::array<int, 4>
 3：void resizeAndMergeGpu(T* targetPtr, const T* const sourcePtr, const std::array<int, 4>& targetSize,
                            const std::array<int, 4>& sourceSize, const std::vector<T>& scaleRatios) 					//获取从TargetPtr地址开始的数据的值
 ```
-## 19：resizeAndMergeCaffe
+## 20：resizeAndMergeCaffe
 ```
 1:void ResizeAndMergeCaffe<T>::LayerSetUp(const std::vector<caffe::Blob<T>*>& bottom, const std::vector<caffe::Blob<T>*>& top) //如果top的size不为1，botton的size不为2,提示错误
 
@@ -273,7 +273,7 @@ void maximumGpu(T* targetPtr, const T* const sourcePtr, const std::array<int, 4>
 7：oid ResizeAndMergeCaffe<T>::Backward_gpu(const std::vector<caffe::Blob<T>*>& top, const std::vector<bool>& propagate_down,
                                               const std::vector<caffe::Blob<T>*>& bottom)					 //函数参数未使用时，不报异常
 ```
-##关键数据的结构
+## 21：关键数据的结构
 ```
 struct OP_API Datum
     {
