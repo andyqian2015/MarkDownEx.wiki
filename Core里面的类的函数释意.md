@@ -58,7 +58,7 @@
 ```
 ## 3：cvMatToOpOutput
 ```
-std::tuple<double, Array<float>> CvMatToOpOutput::format(const cv::Mat& cvInputData) const  //获取每一个输入图像矩阵数据和输出分辨率的比例,并将矩阵按比例变换后输出
+std::tuple<double, Array<float>> CvMatToOpOutput::format(const cv::Mat& cvInputData) const  //获取输入图像矩阵和输出的分辨率比例,并将矩阵按比例变换后输出
 ```
 ## 4：datum
 ```
